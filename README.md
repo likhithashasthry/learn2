@@ -1,2 +1,1 @@
-# learn2
-practising git
+i am writing in git bash
